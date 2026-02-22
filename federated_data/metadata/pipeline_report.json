@@ -1,0 +1,18 @@
+{
+  "execution_timestamp": "2026-02-19T12:57:01.043942",
+  "data_source": "/Users/mac/Desktop/KAMAL/EDUCATION/MSID/S3/BIg DATA/Project/Stock market dataset",
+  "output_directory": "federated_data",
+  "statistics": {
+    "symbols_processed": 41,
+    "total_data_points": 127184,
+    "federated_clients": 20,
+    "train_split": 0.7000000000000001,
+    "val_split": 0.1,
+    "test_split": 0.2
+  },
+  "features": {
+    "original": 7,
+    "engineered": 10,
+    "targets": 2
+  }
+}

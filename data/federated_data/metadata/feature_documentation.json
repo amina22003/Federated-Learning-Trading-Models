@@ -1,0 +1,32 @@
+{
+  "original_features": {
+    "Date": "Trading date",
+    "Open": "Opening price (normalized)",
+    "High": "Highest price of the day (normalized)",
+    "Low": "Lowest price of the day (normalized)",
+    "Close": "Closing price (normalized)",
+    "Adj Close": "Adjusted closing price (normalized)",
+    "Volume": "Trading volume in shares (normalized)"
+  },
+  "engineered_features": {
+    "Returns": "Daily returns as percentage: (Close - Prev Close) / Prev Close * 100",
+    "MA_5": "Moving average of closing price over 5 days",
+    "MA_20": "Moving average of closing price over 20 days",
+    "Price_MA5_Ratio": "Ratio of current close to 5-day MA (momentum indicator)",
+    "Price_MA20_Ratio": "Ratio of current close to 20-day MA (momentum indicator)",
+    "Volatility": "20-day rolling standard deviation of returns",
+    "Volume_Change": "Daily volume change as percentage",
+    "Volume_Normalized": "Volume normalized by 20-day moving average",
+    "Price_Range": "Daily price range (High - Low) / Open",
+    "Close_Open_Ratio": "Ratio of close to open price"
+  },
+  "target_features": {
+    "Next_Return": "Next day return (target for regression) - percentage",
+    "Direction": "Next day price movement direction (target for classification): 1 (up), 0 (flat), -1 (down)"
+  },
+  "notes": {
+    "normalization": "Features are normalized using StandardScaler (zero mean, unit variance)",
+    "missing_data": "Rows with missing values after feature engineering are removed",
+    "temporal_order": "Train/val/test splits preserve temporal order of data"
+  }
+}

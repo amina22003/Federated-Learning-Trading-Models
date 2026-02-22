@@ -1,0 +1,371 @@
+{
+  "pipeline_config": {
+    "num_clients": 20,
+    "test_split": 0.2,
+    "val_split": 0.1,
+    "seed": 42
+  },
+  "clients": {
+    "client_00": {
+      "num_symbols": 2,
+      "symbols": [
+        "TSEM",
+        "IO"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 9869
+        },
+        "val": {
+          "num_rows": 1098
+        },
+        "test": {
+          "num_rows": 2743
+        }
+      }
+    },
+    "client_01": {
+      "num_symbols": 2,
+      "symbols": [
+        "SNLN",
+        "ULE"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 3395
+        },
+        "val": {
+          "num_rows": 378
+        },
+        "test": {
+          "num_rows": 945
+        }
+      }
+    },
+    "client_02": {
+      "num_symbols": 2,
+      "symbols": [
+        "ATOS",
+        "PUTW"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 2082
+        },
+        "val": {
+          "num_rows": 232
+        },
+        "test": {
+          "num_rows": 580
+        }
+      }
+    },
+    "client_03": {
+      "num_symbols": 2,
+      "symbols": [
+        "CEM",
+        "NVO"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 8836
+        },
+        "val": {
+          "num_rows": 983
+        },
+        "test": {
+          "num_rows": 2455
+        }
+      }
+    },
+    "client_04": {
+      "num_symbols": 2,
+      "symbols": [
+        "OILX",
+        "TOWN"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 4535
+        },
+        "val": {
+          "num_rows": 504
+        },
+        "test": {
+          "num_rows": 1261
+        }
+      }
+    },
+    "client_05": {
+      "num_symbols": 2,
+      "symbols": [
+        "GDV",
+        "SPXE"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 3781
+        },
+        "val": {
+          "num_rows": 421
+        },
+        "test": {
+          "num_rows": 1051
+        }
+      }
+    },
+    "client_06": {
+      "num_symbols": 2,
+      "symbols": [
+        "BLMN",
+        "TVIX"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 3077
+        },
+        "val": {
+          "num_rows": 342
+        },
+        "test": {
+          "num_rows": 855
+        }
+      }
+    },
+    "client_07": {
+      "num_symbols": 2,
+      "symbols": [
+        "ALLT",
+        "ROUS"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 3345
+        },
+        "val": {
+          "num_rows": 373
+        },
+        "test": {
+          "num_rows": 930
+        }
+      }
+    },
+    "client_08": {
+      "num_symbols": 2,
+      "symbols": [
+        "KALA",
+        "RETL"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 2114
+        },
+        "val": {
+          "num_rows": 236
+        },
+        "test": {
+          "num_rows": 588
+        }
+      }
+    },
+    "client_09": {
+      "num_symbols": 2,
+      "symbols": [
+        "WEN",
+        "USI"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 7679
+        },
+        "val": {
+          "num_rows": 854
+        },
+        "test": {
+          "num_rows": 2135
+        }
+      }
+    },
+    "client_10": {
+      "num_symbols": 2,
+      "symbols": [
+        "LQDT",
+        "DGX"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 6774
+        },
+        "val": {
+          "num_rows": 753
+        },
+        "test": {
+          "num_rows": 1883
+        }
+      }
+    },
+    "client_11": {
+      "num_symbols": 2,
+      "symbols": [
+        "JPEM",
+        "DJCI"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 2834
+        },
+        "val": {
+          "num_rows": 316
+        },
+        "test": {
+          "num_rows": 789
+        }
+      }
+    },
+    "client_12": {
+      "num_symbols": 2,
+      "symbols": [
+        "BIL",
+        "ULH"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 5071
+        },
+        "val": {
+          "num_rows": 564
+        },
+        "test": {
+          "num_rows": 1409
+        }
+      }
+    },
+    "client_13": {
+      "num_symbols": 2,
+      "symbols": [
+        "XAR",
+        "MLTI"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 2356
+        },
+        "val": {
+          "num_rows": 263
+        },
+        "test": {
+          "num_rows": 655
+        }
+      }
+    },
+    "client_14": {
+      "num_symbols": 2,
+      "symbols": [
+        "DARE",
+        "OESX"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 3308
+        },
+        "val": {
+          "num_rows": 369
+        },
+        "test": {
+          "num_rows": 920
+        }
+      }
+    },
+    "client_15": {
+      "num_symbols": 2,
+      "symbols": [
+        "SDRL",
+        "DXB"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 4776
+        },
+        "val": {
+          "num_rows": 532
+        },
+        "test": {
+          "num_rows": 1328
+        }
+      }
+    },
+    "client_16": {
+      "num_symbols": 2,
+      "symbols": [
+        "QDYN",
+        "KRNY"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 4055
+        },
+        "val": {
+          "num_rows": 452
+        },
+        "test": {
+          "num_rows": 1128
+        }
+      }
+    },
+    "client_17": {
+      "num_symbols": 2,
+      "symbols": [
+        "NSPR",
+        "NAVI"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 2705
+        },
+        "val": {
+          "num_rows": 301
+        },
+        "test": {
+          "num_rows": 752
+        }
+      }
+    },
+    "client_18": {
+      "num_symbols": 2,
+      "symbols": [
+        "IMOM",
+        "CPSI"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 4012
+        },
+        "val": {
+          "num_rows": 446
+        },
+        "test": {
+          "num_rows": 1115
+        }
+      }
+    },
+    "client_19": {
+      "num_symbols": 3,
+      "symbols": [
+        "REI",
+        "BPY",
+        "PCN"
+      ],
+      "splits": {
+        "train": {
+          "num_rows": 6939
+        },
+        "val": {
+          "num_rows": 773
+        },
+        "test": {
+          "num_rows": 1929
+        }
+      }
+    }
+  }
+}
